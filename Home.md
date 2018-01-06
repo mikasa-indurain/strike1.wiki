@@ -1,1 +1,3 @@
-Welcome to the strike1 wiki!
+strike1 wiki
+
+[[セットアップ]]
